@@ -3,7 +3,7 @@
 #include <vector>
 #include "header/paket.h" //hrs paling atas krna data
 #include "header/sorting.h"
-#include "header/hashTable.h"
+#include "header/hashtable.h"
 #include "header/searching.h"
 #include "header/manifest.h"
 #include "header/graph.h"
@@ -60,7 +60,8 @@ void menuSorting() {
 
 int main() {
     dataPaket = inisialisasiData();
-
+    buatHashTable(dataPaket);
+    
     char pilih;
     do {
         cout << "\n===== FASTTRACK LOGISTICS =====\n";
@@ -77,8 +78,8 @@ int main() {
 
         switch (pilih) {
             case '1' : menuSorting(); break;
-            // case '2' : 
-            // case '3' : 
+            case '2' : menuHashSearch(); break;
+            case '3' : menuSearching(dataPaket); break;
             // case '5' : 
             // case '6' : 
             // case '7' : 
