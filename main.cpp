@@ -73,13 +73,14 @@ int main() {
         cout << "6. Rute Terpendek & Ongkos Kirim\n";
         cout << "7. Jalur Distribusi Utama (MST)\n";
         cout << "0. Keluar\n";
-        cout << "Pilih menu : "<<endl;
+        cout << "Pilih menu : ";
         cin >> pilih;
 
         switch (pilih) {
             case '1' : menuSorting(); break;
             case '2' : menuHashSearch(); break;
             case '3' : menuSearching(dataPaket); break;
+            case '4' : menuManifest(dataPaket); break;
             // case '5' : 
             // case '6' : 
             // case '7' : 
