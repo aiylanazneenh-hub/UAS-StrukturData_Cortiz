@@ -86,7 +86,7 @@ int main() {
             case '4' : menuManifest(dataPaket); break;
             case '5' : menuTraversal(); break;
             case '6' : menuShortestPath(); break;
-            // case '7' : 
+            case '7' : menuMST(); break;
             case '0' : cout << "Terima kasih!\n"; break;
             default : cout << "Pilihan tidak tersedia.\n";
         }
