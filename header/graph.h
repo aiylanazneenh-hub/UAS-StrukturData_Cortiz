@@ -27,7 +27,7 @@ void tambahSisi(int a, int b, int jarak) {
     daftarSisi.push_back({a, b, jarak});
 }
 
-// isi graf 
+// isi graf sesuai gambar & teks di soal
 void buatGraf() {
     tambahSisi(0, 1, 4);
     tambahSisi(0, 2, 6);
@@ -39,8 +39,7 @@ void buatGraf() {
     tambahSisi(3, 5, 6);
     tambahSisi(3, 6, 4);
     tambahSisi(4, 7, 5);
-    tambahSisi(4, 8, 4);
-    tambahSisi(4, 9, 9);
+    tambahSisi(4, 8, 9);
     tambahSisi(5, 7, 4);
     tambahSisi(5, 9, 10);
     tambahSisi(6, 9, 3);
