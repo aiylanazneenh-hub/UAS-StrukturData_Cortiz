@@ -7,6 +7,8 @@
 #include "header/searching.h"
 #include "header/manifest.h"
 #include "header/graph.h"
+#include "header/traversal.h"
+#include "header/shortest_path.h"
 #include "header/mst.h"
 using namespace std;
 
@@ -61,6 +63,7 @@ void menuSorting() {
 int main() {
     dataPaket = inisialisasiData();
     buatHashTable(dataPaket);
+    buatGraf();
     
     char pilih;
     do {
@@ -81,8 +84,8 @@ int main() {
             case '2' : menuHashSearch(); break;
             case '3' : menuSearching(dataPaket); break;
             case '4' : menuManifest(dataPaket); break;
-            // case '5' : 
-            // case '6' : 
+            case '5' : menuTraversal(); break;
+            case '6' : menuShortestPath(); break;
             // case '7' : 
             case '0' : cout << "Terima kasih!\n"; break;
             default : cout << "Pilihan tidak tersedia.\n";
